@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+
+# a real manuscript content tree (samples/ holds the reference artifacts)
+/Generated Images/
+
+# render + dry-run artifacts at the repo root
+# (samples/candidates-layout/_candidates is the kept reference shape)
+/_candidates/
+api_shot*.json
+api_cand_*.json

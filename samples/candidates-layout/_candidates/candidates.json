@@ -1,0 +1,1 @@
+{ "chapter": "Book 1/Chapter 08 - The Kobold Who Wanted Wings", "shots": { "08": { "label": "...", "candidates": [], "upscales": [{"from":9,"file":"up_c09.png"},{"from":4,"file":"up_c04.png"}], "final": {"A":{"from":9,"file":"shot08_A.png"},"B":{"from":4,"file":"shot08_B.png"}} } } }
