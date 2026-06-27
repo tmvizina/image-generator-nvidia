@@ -1,0 +1,53 @@
+{
+  "_comment": "Auto-suggestion triggers for the photoreal-refine + video-upscale flows added to image-generator-nvidia. The UserPromptSubmit hook reads this. SKILL.md files also work for direct /invocation and the Skill tool without these entries. If the existing zimage skills (image-prompt-cinematographer-v2, zimage-render-curator) need triggers too, add them here.",
+  "flux-kontext-setup": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["flux kontext", "kontext", "fetch_models", "preflight", "comfyui-gguf", "kontext models", "photoreal refiner"],
+      "intentPatterns": [
+        "(set ?up|install|download|prepare|configure).*(kontext|comfyui|models)",
+        "(get|make).*(3080|pc|comfyui).*(ready|set ?up)"
+      ]
+    }
+  },
+  "flux-kontext-refine": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["flux kontext", "kontext", "photoreal", "photoreal pass", "refine pass", "flux_kontext_refine", "make photoreal"],
+      "intentPatterns": [
+        "(make|render|generate).*(photoreal|photo ?realistic)",
+        "(run|do).*(kontext|refine|photoreal).*(on|against|over)",
+        "(refine|photoreal).*(image|images|folder|picture|render)"
+      ]
+    }
+  },
+  "video-upscale-setup": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["video upscale", "upscale setup", "ultimatesdupscale", "videohelpersuite", "vhs", "4x-ultrasharp", "4k upscaler"],
+      "intentPatterns": [
+        "(set ?up|install|prepare|configure).*(video|upscal|comfyui).*(upscal|model|node|4k)?",
+        "(install).*(vhs|ultimatesdupscale|videohelpersuite)"
+      ]
+    }
+  },
+  "video-upscale": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["upscale video", "video upscale", "1080p to 4k", "4k", "upscale_video", "esrgan", "sdxl upscale"],
+      "intentPatterns": [
+        "(upscale|upres|enhance).*(video|clip|footage|mp4)",
+        "(make|render).*(video|clip).*(4k|2160|uhd)",
+        "(1080p?|1080).*(to|->|→).*(4k|2160|uhd)"
+      ]
+    }
+  }
+}
