@@ -11,3 +11,8 @@ __pycache__/
 /_candidates/
 api_shot*.json
 api_cand_*.json
+
+# video-upscale scratch (exploded frames + chunk mp4s — can be tens of GB)
+*_work/
+# flux-kontext / video batch outputs
+*_photoreal/

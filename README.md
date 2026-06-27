@@ -1,9 +1,27 @@
-# image-prompts-zimage-pc
+# image-generator-nvidia
 
-**Author Z-Image image prompts for _The Road Beneath Dragon Wings_, then render and
-curate them locally on the RTX 3080 Ti PC.**
+**Local image & video generation on the RTX 3080 Ti PC — Z-Image prompt → render →
+curate, FLUX.1 Kontext photoreal refinement, and 1080p → 4K video upscaling.**
 
-This repo owns the full **local PC** loop for the Z-Image model:
+This repo hosts **three self-contained local-PC flows**, each with its own driver,
+`fetch_models.py`, `preflight.py`, and Claude skills:
+
+| Flow | What it does | Skills |
+|------|--------------|--------|
+| **Z-Image** (repo root) | author Z-Image prompts for _The Road Beneath Dragon Wings_, then render + curate a best-of-N → A/B per shot | `image-prompt-cinematographer-v2`, `zimage-render-curator` |
+| **[flux-kontext-refine/](flux-kontext-refine/README.md)** | turn existing image generations photoreal via **FLUX.1 Kontext**, preserving the subject | `flux-kontext-setup`, `flux-kontext-refine` |
+| **[video-upscale/](video-upscale/README.md)** | **1080p → 4K** video via SDXL tile-refine + a chunked, resumable, audio-preserving driver | `video-upscale-setup`, `video-upscale` |
+
+All skills live in `skills/` (mirrored to `tools/` for PC install); auto-suggest triggers
+are in `skills/skill-rules.json`. Set `IMAGE_GEN_NVIDIA_REPO` to this repo's root on the PC
+so the skills can locate their scripts without searching. The Z-Image flow is documented
+below; the other two each have their own README.
+
+---
+
+## Z-Image flow
+
+The Z-Image flow owns the full **local PC** loop for the Z-Image model:
 
 1. **Write the prompts** — the `image-prompt-cinematographer-v2` skill turns a
    chapter into `image-prompts.zimage.md` (one natural-language prompt per shot).
