@@ -25,6 +25,20 @@
       ]
     }
   },
+  "flux-reference-angles": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["reference angles", "multi-angle", "multi angle", "reference set", "reference sheet", "turnaround", "character angles", "more angles", "3/4 view", "profile view", "flux_reference_angles"],
+      "intentPatterns": [
+        "(make|build|generate|create).*(reference|multi-?angle|turnaround).*(set|sheet|angles|views|folder)?",
+        "(front|3/?4|three[- ]quarter|profile|expression).*(view|angle).*(of|for)",
+        "(more|extra|additional).*(angles|views|references).*(for|of).*(seed|character)",
+        "(turn|make).*(seed).*(into).*(folder|set|angles|views)"
+      ]
+    }
+  },
   "video-upscale-setup": {
     "type": "domain",
     "enforcement": "suggest",
@@ -47,6 +61,59 @@
         "(upscale|upres|enhance).*(video|clip|footage|mp4)",
         "(make|render).*(video|clip).*(4k|2160|uhd)",
         "(1080p?|1080).*(to|->|→).*(4k|2160|uhd)"
+      ]
+    }
+  },
+  "zimage-lora-setup": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["lora training", "train lora", "ai-toolkit", "ostris", "z-image lora", "zimage lora", "lora trainer", "de-distill adapter"],
+      "intentPatterns": [
+        "(set ?up|install|prepare|configure).*(lora|ai-?toolkit|trainer)",
+        "(get|make).*(lora|trainer).*(ready|set ?up)"
+      ]
+    }
+  },
+  "zimage-lora-train": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["train lora", "character lora", "train_zimage_lora", "zimg-", "identity lora", "z-image lora", "zimage lora"],
+      "intentPatterns": [
+        "(train|make|build|create).*(lora)",
+        "(train|build).*(character|identity|charlie|gilbert|skwerker|dossi|oolong).*(lora)?",
+        "(lora).*(for|on).*(character|charlie|gilbert|seed)"
+      ]
+    }
+  },
+  "zimage-lora-dataset": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["lora dataset", "training dataset", "caption the seeds", "caption seeds", "training captions", "trainer-ready", "trigger token", "zimage_lora_dataset", "prep for lora", "lora captions", "caption the reference"],
+      "intentPatterns": [
+        "(build|make|prep|prepare|create).*(lora).*(dataset|data|captions?)",
+        "(caption|write captions).*(seed|reference|training|angles?|images?)",
+        "(prep|prepare|ready|get).*(for|before).*(lora|training|train)",
+        "(trigger|captions?).*(for|on).*(lora|character|training)"
+      ]
+    }
+  },
+  "zimage-photoreal-prompt-builder": {
+    "type": "domain",
+    "enforcement": "suggest",
+    "priority": "medium",
+    "promptTriggers": {
+      "keywords": ["photoreal prompt", "convert prompts", "per-scene", "per scene", "scene file", "image-prompts.md", "zimage prompt", "rewrite prompts", "seed-images.json"],
+      "intentPatterns": [
+        "(convert|rewrite|transform|correct).*(prompt|image-prompts).*(z-?image|photoreal|photo ?realistic)?",
+        "(make|turn).*(prompt|image-prompts).*(photoreal|photo ?realistic|z-?image)",
+        "(per-?scene|one file per scene|split).*(prompt|scene|file)",
+        "(photoreal|z-?image).*(prompt).*(book ?1|chapter|scene)"
       ]
     }
   }

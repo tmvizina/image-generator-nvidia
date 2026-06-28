@@ -53,6 +53,14 @@ Examples:
 """
 from __future__ import annotations
 
+# Force UTF-8 so status glyphs don't crash a non-UTF-8 (cp1252) console.
+import sys as _utf8_console_guard
+for _s in (_utf8_console_guard.stdout, _utf8_console_guard.stderr):
+    try:
+        _s.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
+
 import argparse
 import copy
 import json
@@ -110,16 +118,23 @@ def probe_duration(src: Path) -> float:
                       "format=duration", "-of", "csv=p=0", str(src)]).strip() or 0)
 
 
-def extract_frames(src: Path, frames_dir: Path, fps: float, preview_s: float | None):
+def extract_frames(src: Path, frames_dir: Path, fps: float, preview_s: float | None,
+                   start_s: float | None = None):
     frames_dir.mkdir(parents=True, exist_ok=True)
     if any(frames_dir.glob("*.png")):
         print(f"  frames already extracted in {frames_dir} (delete to re-extract)")
         return
-    cmd = ["ffmpeg", "-y", "-v", "error", "-stats", "-i", str(src)]
+    cmd = ["ffmpeg", "-y", "-v", "error", "-stats"]
+    if start_s:
+        # input seek: fast, and frame-exact here because the resume point is a
+        # cloud-segment boundary, which the segment muxer cut on a keyframe.
+        cmd += ["-ss", str(start_s)]
+    cmd += ["-i", str(src)]
     if preview_s:
         cmd += ["-t", str(preview_s)]
     cmd += ["-vsync", "0", "-qscale:v", "1", str(frames_dir / "f_%08d.png")]
-    print(f"  extracting frames -> {frames_dir} ...")
+    print(f"  extracting frames -> {frames_dir} "
+          f"{'(from %.3fs) ' % start_s if start_s else ''}...")
     subprocess.run(cmd, check=True)
 
 
@@ -137,14 +152,31 @@ def load_graph(mode: str, frames_dir: Path, fps: float, overrides: dict) -> dict
             if overrides.get(k) is not None:
                 si[k] = overrides[k]
         si["tile_height"] = si.get("tile_height", overrides.get("tile_width"))
+    if mode == "esrgan":
+        # encode controls — defaults (NVENC h264 @ bitrate Mbit) MATCH the cloud
+        # pod so regenerated chunks splice into pod output with no seam. Fall back
+        # to libx264 if this box's ComfyUI/ffmpeg has no h264_nvenc.
+        so = g["7"]["inputs"]
+        if overrides.get("upscale_model"):
+            g["4"]["inputs"]["model_name"] = overrides["upscale_model"]
+        if overrides.get("encoder") == "libx264":
+            so["format"] = "video/h264-mp4"
+            so["crf"] = overrides.get("crf") or 12
+            so.pop("bitrate", None); so.pop("megabit", None)
+        else:
+            so["format"] = "video/nvenc_h264-mp4"
+            so["megabit"] = True
+            if overrides.get("bitrate_mbit"):
+                so["bitrate"] = overrides["bitrate_mbit"]
     return g
 
 
 def queue_chunk(comfy: str, cid: str, graph: dict, offset: int, cap: int,
-                prefix: str) -> str:
+                prefix: str, nth: int = 1) -> str:
     g = copy.deepcopy(graph)
     g["5"]["inputs"]["skip_first_images"] = offset
     g["5"]["inputs"]["image_load_cap"] = cap
+    g["5"]["inputs"]["select_every_nth"] = nth
     g["7"]["inputs"]["filename_prefix"] = prefix
     r = requests.post(f"{comfy}/prompt", json={"prompt": g, "client_id": cid}, timeout=60)
     if r.status_code != 200:
@@ -210,6 +242,22 @@ def main():
     ap.add_argument("--chunk-size", type=int, default=120, help="frames per ComfyUI prompt")
     ap.add_argument("--preview-seconds", type=float, default=None,
                     help="only process the first N seconds (speed test)")
+    ap.add_argument("--start-seconds", type=float, default=None,
+                    help="start at time T instead of 0 — upscale frames [T..end]. Use to "
+                         "regenerate the TAIL a cloud run didn't reach (T = duration of the "
+                         "downloaded body). Seek is frame-exact on cloud-segment boundaries.")
+    # esrgan encode (defaults MATCH the cloud pod for seamless splicing)
+    ap.add_argument("--upscale-model", dest="upscale_model",
+                    help="esrgan model (default RealESRGAN_x2plus.pth — must match the pod)")
+    ap.add_argument("--bitrate-mbit", dest="bitrate_mbit", type=int, default=40,
+                    help="NVENC 4K bitrate in Mbit (pod uses 40)")
+    ap.add_argument("--encoder", choices=["nvenc", "libx264"], default="nvenc",
+                    help="nvenc (matches pod) or libx264 fallback if no h264_nvenc here")
+    ap.add_argument("--parity", choices=["all", "even", "odd"], default="all",
+                    help="process every frame (all), or only even/odd frames to build a "
+                         "half-rate pass. Upscale 'even' and 'odd' separately, then "
+                         "interleave_fps.py weaves them into a double-rate result. "
+                         "even/odd outputs play at source-fps/2 and get an _even/_odd suffix.")
     # sdxl overrides
     ap.add_argument("--ckpt-name", dest="ckpt_name")
     ap.add_argument("--steps", type=int)
@@ -226,43 +274,66 @@ def main():
         if not shutil.which(tool):
             sys.exit(f"{tool} not on PATH (must be on the same box as the frames)")
 
-    out = args.out or args.source.with_name(args.source.stem + "_4k.mp4")
+    parity = args.parity
+    nth = 1 if parity == "all" else 2
+    pstart = 1 if parity == "odd" else 0           # raw index of this parity's first frame
+    suffix = "" if parity == "all" else f"_{parity}"
+    if args.start_seconds:
+        suffix += f"_from{int(round(args.start_seconds))}s"
+
+    out = args.out or args.source.with_name(args.source.stem + f"_4k{suffix}.mp4")
     work = args.work or args.source.with_name(args.source.stem + "_work")
     frames_dir = work / "frames_in"
-    chunks_dir = work / "chunks"
+    chunks_dir = work / ("chunks" + suffix)        # even/odd get their own chunk dirs
     chunks_dir.mkdir(parents=True, exist_ok=True)
 
     info = probe(args.source)
-    total = info["frames"]
+    start_frames = int(round((args.start_seconds or 0) * info["fps"]))
+    total_raw = info["frames"] - start_frames        # frames from start_seconds to end
     if args.preview_seconds:
-        total = min(total, int(math.ceil(args.preview_seconds * info["fps"])))
+        total_raw = min(total_raw, int(math.ceil(args.preview_seconds * info["fps"])))
+    # frames THIS parity processes: even gets the ceil half (0,2,4,..), odd the floor half
+    if parity == "even":
+        total = (total_raw + 1) // 2
+    elif parity == "odd":
+        total = total_raw // 2
+    else:
+        total = total_raw
+    out_fps = info["fps"] / nth                     # even/odd play at half rate; interleave restores full
     n_chunks = max(1, math.ceil(total / args.chunk_size))
     print(f"source : {args.source.name}  {info['w']}x{info['h']} @ {info['fps']:.3f}fps  "
           f"audio={info['audio']}")
-    print(f"target : 3840x2160  mode={args.mode}  chunk={args.chunk_size}  "
-          f"frames={total}  chunks={n_chunks}")
+    print(f"target : 3840x2160  mode={args.mode}  parity={parity}  out_fps={out_fps:.3f}  "
+          f"chunk={args.chunk_size}  frames={total}  chunks={n_chunks}")
     print(f"out    : {out}")
     print(f"work   : {work}")
 
     overrides = {k: getattr(args, k) for k in
                  ("ckpt_name", "steps", "denoise", "cfg", "seed", "tile_width")}
-    graph = load_graph(args.mode, frames_dir.resolve(), info["fps"], overrides)
+    overrides.update(bitrate_mbit=args.bitrate_mbit, encoder=args.encoder,
+                     upscale_model=args.upscale_model)
+    graph = load_graph(args.mode, frames_dir.resolve(), out_fps, overrides)
 
     if args.dry_run:
-        print("\n--- dry run: chunk-0 graph (skip=0, cap=%d) ---" % args.chunk_size)
+        cap0 = min(args.chunk_size, total)
+        print(f"\n--- dry run: chunk-0 graph (parity={parity}, skip={pstart}, "
+              f"nth={nth}, cap={cap0}) ---")
         demo = copy.deepcopy(graph)
-        demo["5"]["inputs"].update(skip_first_images=0, image_load_cap=args.chunk_size)
+        demo["5"]["inputs"].update(skip_first_images=pstart, image_load_cap=cap0,
+                                   select_every_nth=nth)
         print(json.dumps(demo, indent=2))
         return
 
-    extract_frames(args.source, frames_dir, info["fps"], args.preview_seconds)
+    extract_frames(args.source, frames_dir, info["fps"], args.preview_seconds,
+                   args.start_seconds)
     cid = uuid.uuid4().hex
     started = time.time()
     chunk_files: list[Path] = []
     done_frames = 0
     for i in range(n_chunks):
-        offset = i * args.chunk_size
-        cap = min(args.chunk_size, total - offset)
+        sel_offset = i * args.chunk_size            # offset in selected-frame units
+        cap = min(args.chunk_size, total - sel_offset)
+        raw_skip = pstart + sel_offset * nth        # convert to a raw skip; VHS applies skip->nth->cap
         dest = chunks_dir / f"chunk_{i:05d}.mp4"
         chunk_files.append(dest)
         if dest.exists() and dest.stat().st_size > 0:
@@ -270,7 +341,8 @@ def main():
             done_frames += cap
             continue
         t0 = time.time()
-        pid = queue_chunk(args.comfy_url, cid, graph, offset, cap, f"upscaled/chunk_{i:05d}")
+        pid = queue_chunk(args.comfy_url, cid, graph, raw_skip, cap,
+                          f"upscaled/{parity}/chunk_{i:05d}", nth)
         outputs = wait_for(args.comfy_url, pid)
         fetch_video(args.comfy_url, outputs, dest)
         dt = time.time() - t0
@@ -283,6 +355,10 @@ def main():
     print(f"\nassembling {len(chunk_files)} chunks -> {out}")
     concat_and_mux(chunk_files, args.source, out, info["audio"])
     print(f"done in {(time.time()-started)/60:.1f} min  ->  {out}")
+    if parity != "all":
+        other = "odd" if parity == "even" else "even"
+        print(f"  parity={parity} done. Next: --parity {other}, then "
+              f"interleave_fps.py to weave them into a {info['fps']:.0f}fps result.")
 
 
 if __name__ == "__main__":

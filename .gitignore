@@ -14,5 +14,20 @@ api_cand_*.json
 
 # video-upscale scratch (exploded frames + chunk mp4s — can be tens of GB)
 *_work/
+# seedvr2 pod secrets + downloaded results
+video-upscale/seedvr2/pod.env
+*.env
+!*.env.example
+*_4k_out/
 # flux-kontext / video batch outputs
 *_photoreal/
+
+# lora-train job dirs: staged datasets, patched configs, ai-toolkit output + checkpoints
+/lora-train/_loras/
+
+# generated media — never commit renders/clips
+*.png
+*.jpg
+*.mp4
+# ...but samples/ is the curated reference artifact tree — keep it tracked
+!samples/**

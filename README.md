@@ -3,13 +3,16 @@
 **Local image & video generation on the RTX 3080 Ti PC — Z-Image prompt → render →
 curate, FLUX.1 Kontext photoreal refinement, and 1080p → 4K video upscaling.**
 
-This repo hosts **three self-contained local-PC flows**, each with its own driver,
-`fetch_models.py`, `preflight.py`, and Claude skills:
+This repo hosts **five self-contained local-PC flows**, each with its own driver,
+`preflight.py`, and Claude skills (most also ship a `fetch_models.py`):
 
 | Flow | What it does | Skills |
 |------|--------------|--------|
 | **Z-Image** (repo root) | author Z-Image prompts for _The Road Beneath Dragon Wings_, then render + curate a best-of-N → A/B per shot | `image-prompt-cinematographer-v2`, `zimage-render-curator` |
+| **[lora-dataset/](lora-dataset/README.md)** | turn a character's reference array into a **trainer-ready Z-Image LoRA dataset** — short, identity-clean `[trigger]` captions + a trigger token + manifest — so `lora-train` runs with zero prep | `zimage-lora-dataset` |
+| **[lora-train/](lora-train/README.md)** | train per-character **Z-Image identity LoRAs** from the seed folders via Ostris **ai-toolkit** → `zimg-<char>.safetensors` for the render flow's `--use-loras` | `zimage-lora-setup`, `zimage-lora-train` |
 | **[flux-kontext-refine/](flux-kontext-refine/README.md)** | turn existing image generations photoreal via **FLUX.1 Kontext**, preserving the subject | `flux-kontext-setup`, `flux-kontext-refine` |
+| **[flux-reference-angles/](flux-reference-angles/README.md)** | turn one character seed into a **consistent multi-angle reference set** (front, 3/4, profile, expressions) via the FLUX.1 Kontext graph — the per-character array the render + LoRA flows pull from | `flux-reference-angles` (rides on `flux-kontext-setup`) |
 | **[video-upscale/](video-upscale/README.md)** | **1080p → 4K** video via SDXL tile-refine + a chunked, resumable, audio-preserving driver | `video-upscale-setup`, `video-upscale` |
 
 All skills live in `skills/` (mirrored to `tools/` for PC install); auto-suggest triggers

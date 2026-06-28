@@ -1,0 +1,1249 @@
+19:04:17 winners: 16
+19:04:18 === 01-Aaric_photoreal ===
+19:04:19   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.1_s101.png  (27.3s)
+done.
+19:04:47   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.1_s101.png -> 01-Aaric_photoreal_master_d0.1_s101.png  (9.3s)
+done.
+19:04:56   refine@native d0.1 s202
+20:40:13 winners: 16
+20:40:18 === 01-Aaric_photoreal ===
+20:40:18   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.1_s202.png  (50.7s)
+done.
+20:41:11   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.1_s202.png -> 01-Aaric_photoreal_master_d0.1_s202.png  (12.0s)
+done.
+20:41:25   throttle: 67s active -> idle 100s (~40% GPU)
+20:57:33 winners: 16
+20:57:36 === 01-Aaric_photoreal ===
+20:57:36   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.1_s303.png  (25.9s)
+done.
+20:58:02   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.1_s303.png -> 01-Aaric_photoreal_master_d0.1_s303.png  (7.7s)
+done.
+20:58:10   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.15_s101.png -> 01-Aaric_photoreal_master_d0.15_s101.png  (7.6s)
+done.
+20:58:18   refine@native d0.15 s202
+20:59:02 winners: 16
+20:59:03 === 01-Aaric_photoreal ===
+20:59:03   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.15_s202.png  (1.5s)
+done.
+20:59:05   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.15_s202.png -> 01-Aaric_photoreal_master_d0.15_s202.png  (7.6s)
+done.
+20:59:13   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.15_s303.png  (25.7s)
+done.
+20:59:39   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.15_s303.png -> 01-Aaric_photoreal_master_d0.15_s303.png  (7.6s)
+done.
+20:59:47   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.2_s101.png  (27.2s)
+done.
+21:00:15   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.2_s101.png -> 01-Aaric_photoreal_master_d0.2_s101.png  (7.7s)
+done.
+21:00:23   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.2_s202.png  (26.0s)
+done.
+21:00:49   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.2_s202.png -> 01-Aaric_photoreal_master_d0.2_s202.png  (7.6s)
+done.
+21:00:57   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Aaric_photoreal.png -> 01-Aaric_photoreal_nr_d0.2_s303.png  (25.7s)
+done.
+21:01:24   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Aaric_photoreal_nr_d0.2_s303.png -> 01-Aaric_photoreal_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> 01-Aaric_photoreal__grid.png  (9 panels, 3x3)
+21:01:37   ✓ stitched 01-Aaric_photoreal__grid.png
+21:01:37 === 01-Charlie_photoreal ===
+21:01:37   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.1_s101.png  (27.2s)
+done.
+21:02:04   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.1_s101.png -> 01-Charlie_photoreal_master_d0.1_s101.png  (7.7s)
+done.
+21:02:12   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.1_s202.png  (27.2s)
+done.
+21:02:40   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.1_s202.png -> 01-Charlie_photoreal_master_d0.1_s202.png  (7.6s)
+done.
+21:02:48   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.1_s303.png  (27.4s)
+done.
+21:03:16   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.1_s303.png -> 01-Charlie_photoreal_master_d0.1_s303.png  (7.7s)
+done.
+21:03:24   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.15_s101.png  (25.9s)
+done.
+21:03:51   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.15_s101.png -> 01-Charlie_photoreal_master_d0.15_s101.png  (7.6s)
+done.
+21:03:59   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.15_s202.png  (25.7s)
+done.
+21:04:25   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.15_s202.png -> 01-Charlie_photoreal_master_d0.15_s202.png  (7.6s)
+done.
+21:04:33   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.15_s303.png  (25.7s)
+done.
+21:04:59   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.15_s303.png -> 01-Charlie_photoreal_master_d0.15_s303.png  (7.6s)
+done.
+21:05:07   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.2_s101.png  (25.7s)
+done.
+21:05:33   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.2_s101.png -> 01-Charlie_photoreal_master_d0.2_s101.png  (7.6s)
+done.
+21:05:41   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.2_s202.png  (27.2s)
+done.
+21:06:09   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.2_s202.png -> 01-Charlie_photoreal_master_d0.2_s202.png  (7.6s)
+done.
+21:06:17   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] 01-Charlie_photoreal.png -> 01-Charlie_photoreal_nr_d0.2_s303.png  (25.7s)
+done.
+21:06:43   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] 01-Charlie_photoreal_nr_d0.2_s303.png -> 01-Charlie_photoreal_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> 01-Charlie_photoreal__grid.png  (9 panels, 3x3)
+21:06:57   ✓ stitched 01-Charlie_photoreal__grid.png
+21:06:57 === Aaric 2_v2_seed101 ===
+21:06:57   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.1_s101.png  (27.3s)
+done.
+21:07:25   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.1_s101.png -> Aaric 2_v2_seed101_master_d0.1_s101.png  (7.6s)
+done.
+21:07:33   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.1_s202.png  (28.8s)
+done.
+21:08:02   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.1_s202.png -> Aaric 2_v2_seed101_master_d0.1_s202.png  (7.7s)
+done.
+21:08:10   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.1_s303.png  (27.2s)
+done.
+21:08:38   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.1_s303.png -> Aaric 2_v2_seed101_master_d0.1_s303.png  (7.7s)
+done.
+21:08:46   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.15_s101.png  (27.2s)
+done.
+21:09:13   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.15_s101.png -> Aaric 2_v2_seed101_master_d0.15_s101.png  (7.7s)
+done.
+21:09:22   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.15_s202.png  (27.6s)
+done.
+21:09:50   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.15_s202.png -> Aaric 2_v2_seed101_master_d0.15_s202.png  (7.6s)
+done.
+21:09:58   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.15_s303.png  (28.7s)
+done.
+21:10:27   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.15_s303.png -> Aaric 2_v2_seed101_master_d0.15_s303.png  (7.6s)
+done.
+21:10:35   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.2_s101.png  (28.8s)
+done.
+21:11:04   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.2_s101.png -> Aaric 2_v2_seed101_master_d0.2_s101.png  (7.6s)
+done.
+21:11:13   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.2_s202.png  (27.2s)
+done.
+21:11:40   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.2_s202.png -> Aaric 2_v2_seed101_master_d0.2_s202.png  (7.6s)
+done.
+21:11:48   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101.png -> Aaric 2_v2_seed101_nr_d0.2_s303.png  (27.2s)
+done.
+21:12:16   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Aaric 2_v2_seed101_nr_d0.2_s303.png -> Aaric 2_v2_seed101_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> Aaric 2_v2_seed101__grid.png  (9 panels, 3x3)
+21:12:29   ✓ stitched Aaric 2_v2_seed101__grid.png
+21:12:29 === Charlie Again_v3_seed101 ===
+21:12:29   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.1_s101.png  (27.4s)
+done.
+21:12:57   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.1_s101.png -> Charlie Again_v3_seed101_master_d0.1_s101.png  (7.6s)
+done.
+21:13:05   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.1_s202.png  (27.2s)
+done.
+21:13:33   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.1_s202.png -> Charlie Again_v3_seed101_master_d0.1_s202.png  (7.6s)
+done.
+21:13:41   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.1_s303.png  (25.7s)
+done.
+21:14:07   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.1_s303.png -> Charlie Again_v3_seed101_master_d0.1_s303.png  (7.6s)
+done.
+21:14:15   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.15_s101.png  (26.0s)
+done.
+21:14:41   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.15_s101.png -> Charlie Again_v3_seed101_master_d0.15_s101.png  (7.7s)
+done.
+21:14:49   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.15_s202.png  (27.2s)
+done.
+21:15:17   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.15_s202.png -> Charlie Again_v3_seed101_master_d0.15_s202.png  (7.6s)
+done.
+21:15:25   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.15_s303.png  (27.2s)
+done.
+21:15:53   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.15_s303.png -> Charlie Again_v3_seed101_master_d0.15_s303.png  (7.6s)
+done.
+21:16:01   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.2_s101.png  (27.2s)
+done.
+21:16:28   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.2_s101.png -> Charlie Again_v3_seed101_master_d0.2_s101.png  (7.6s)
+done.
+21:16:36   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.2_s202.png  (27.6s)
+done.
+21:17:04   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.2_s202.png -> Charlie Again_v3_seed101_master_d0.2_s202.png  (7.6s)
+done.
+21:17:13   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101.png -> Charlie Again_v3_seed101_nr_d0.2_s303.png  (28.8s)
+done.
+21:17:42   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie Again_v3_seed101_nr_d0.2_s303.png -> Charlie Again_v3_seed101_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> Charlie Again_v3_seed101__grid.png  (9 panels, 3x3)
+21:17:55   ✓ stitched Charlie Again_v3_seed101__grid.png
+21:17:55 === Charlie and Hazirawn_v1_seed101 ===
+21:17:55   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.1_s101.png  (25.9s)
+done.
+21:18:21   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.1_s101.png -> Charlie and Hazirawn_v1_seed101_master_d0.1_s101.png  (7.7s)
+done.
+21:18:29   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.1_s202.png  (25.8s)
+done.
+21:18:56   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.1_s202.png -> Charlie and Hazirawn_v1_seed101_master_d0.1_s202.png  (7.7s)
+done.
+21:19:04   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.1_s303.png  (26.1s)
+done.
+21:19:30   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.1_s303.png -> Charlie and Hazirawn_v1_seed101_master_d0.1_s303.png  (7.6s)
+done.
+21:19:38   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.15_s101.png  (27.2s)
+done.
+21:20:06   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.15_s101.png -> Charlie and Hazirawn_v1_seed101_master_d0.15_s101.png  (7.6s)
+done.
+21:20:14   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.15_s202.png  (27.2s)
+done.
+21:20:42   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.15_s202.png -> Charlie and Hazirawn_v1_seed101_master_d0.15_s202.png  (7.6s)
+done.
+21:20:50   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.15_s303.png  (27.3s)
+done.
+21:21:17   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.15_s303.png -> Charlie and Hazirawn_v1_seed101_master_d0.15_s303.png  (7.7s)
+done.
+21:21:26   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.2_s101.png  (27.2s)
+done.
+21:21:53   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.2_s101.png -> Charlie and Hazirawn_v1_seed101_master_d0.2_s101.png  (7.6s)
+done.
+21:22:01   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.2_s202.png  (27.2s)
+done.
+21:22:29   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.2_s202.png -> Charlie and Hazirawn_v1_seed101_master_d0.2_s202.png  (7.6s)
+done.
+21:22:37   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101_nr_d0.2_s303.png  (27.2s)
+done.
+21:23:05   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101_nr_d0.2_s303.png -> Charlie and Hazirawn_v1_seed101_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> Charlie and Hazirawn_v1_seed101__grid.png  (9 panels, 3x3)
+21:23:17   ✓ stitched Charlie and Hazirawn_v1_seed101__grid.png
+21:23:18 === Dossi (1)_v2_seed101 ===
+21:23:18   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.1_s101.png  (27.2s)
+done.
+21:23:45   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.1_s101.png -> Dossi (1)_v2_seed101_master_d0.1_s101.png  (7.6s)
+done.
+21:23:53   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.1_s202.png  (27.2s)
+done.
+21:24:21   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.1_s202.png -> Dossi (1)_v2_seed101_master_d0.1_s202.png  (7.6s)
+done.
+21:24:29   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.1_s303.png  (27.3s)
+done.
+21:24:57   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.1_s303.png -> Dossi (1)_v2_seed101_master_d0.1_s303.png  (7.6s)
+done.
+21:25:05   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.15_s101.png  (27.3s)
+done.
+21:25:33   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.15_s101.png -> Dossi (1)_v2_seed101_master_d0.15_s101.png  (7.7s)
+done.
+21:25:41   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.15_s202.png  (27.2s)
+done.
+21:26:08   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.15_s202.png -> Dossi (1)_v2_seed101_master_d0.15_s202.png  (7.7s)
+done.
+21:26:17   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.15_s303.png  (27.2s)
+done.
+21:26:44   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.15_s303.png -> Dossi (1)_v2_seed101_master_d0.15_s303.png  (7.7s)
+done.
+21:26:53   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.2_s101.png  (28.8s)
+done.
+21:27:22   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.2_s101.png -> Dossi (1)_v2_seed101_master_d0.2_s101.png  (7.6s)
+done.
+21:27:30   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.2_s202.png  (28.8s)
+done.
+21:27:59   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.2_s202.png -> Dossi (1)_v2_seed101_master_d0.2_s202.png  (6.1s)
+done.
+21:28:06   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101.png -> Dossi (1)_v2_seed101_nr_d0.2_s303.png  (25.7s)
+done.
+21:28:32   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi (1)_v2_seed101_nr_d0.2_s303.png -> Dossi (1)_v2_seed101_master_d0.2_s303.png  (6.1s)
+done.
+  grid -> Dossi (1)_v2_seed101__grid.png  (9 panels, 3x3)
+21:28:43   ✓ stitched Dossi (1)_v2_seed101__grid.png
+21:28:43 === Dossi_v2_seed101 ===
+21:28:43   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.1_s101.png  (25.8s)
+done.
+21:29:09   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.1_s101.png -> Dossi_v2_seed101_master_d0.1_s101.png  (7.6s)
+done.
+21:29:18   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.1_s202.png  (26.1s)
+done.
+21:29:44   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.1_s202.png -> Dossi_v2_seed101_master_d0.1_s202.png  (7.6s)
+done.
+21:29:52   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.1_s303.png  (24.2s)
+done.
+21:30:17   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.1_s303.png -> Dossi_v2_seed101_master_d0.1_s303.png  (7.6s)
+done.
+21:30:25   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.15_s101.png  (25.7s)
+done.
+21:30:51   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.15_s101.png -> Dossi_v2_seed101_master_d0.15_s101.png  (7.7s)
+done.
+21:30:59   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.15_s202.png  (27.2s)
+done.
+21:31:27   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.15_s202.png -> Dossi_v2_seed101_master_d0.15_s202.png  (7.6s)
+done.
+21:31:35   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.15_s303.png  (27.2s)
+done.
+21:32:02   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.15_s303.png -> Dossi_v2_seed101_master_d0.15_s303.png  (7.6s)
+done.
+21:32:10   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.2_s101.png  (22.7s)
+done.
+21:32:34   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.2_s101.png -> Dossi_v2_seed101_master_d0.2_s101.png  (6.1s)
+done.
+21:32:40   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.2_s202.png  (26.0s)
+done.
+21:33:06   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.2_s202.png -> Dossi_v2_seed101_master_d0.2_s202.png  (7.8s)
+done.
+21:33:15   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Dossi_v2_seed101.png -> Dossi_v2_seed101_nr_d0.2_s303.png  (27.5s)
+done.
+21:33:43   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Dossi_v2_seed101_nr_d0.2_s303.png -> Dossi_v2_seed101_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> Dossi_v2_seed101__grid.png  (9 panels, 3x3)
+21:33:56   ✓ stitched Dossi_v2_seed101__grid.png
+21:33:56 === Gilbert Black Dragon FIght_v1_seed101__d0.1 ===
+21:33:56   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.1_s101.png  (28.7s)
+done.
+21:34:26   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.1_s101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.1_s101.png  (7.6s)
+done.
+21:34:34   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.1_s202.png  (27.4s)
+done.
+21:35:02   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.1_s202.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.1_s202.png  (7.6s)
+done.
+21:35:10   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.1_s303.png  (26.2s)
+done.
+21:35:36   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.1_s303.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.1_s303.png  (7.6s)
+done.
+21:35:44   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.15_s101.png  (22.7s)
+done.
+21:36:07   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.15_s101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.15_s101.png  (6.1s)
+done.
+21:36:14   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.15_s202.png  (24.2s)
+done.
+21:36:38   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.15_s202.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.15_s202.png  (6.1s)
+done.
+21:36:45   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.15_s303.png  (24.2s)
+done.
+21:37:09   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.15_s303.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.15_s303.png  (6.1s)
+done.
+21:37:16   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.2_s101.png  (24.2s)
+done.
+21:37:41   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.2_s101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.2_s101.png  (6.1s)
+done.
+21:37:47   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.2_s202.png  (22.7s)
+done.
+21:38:10   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.2_s202.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.2_s202.png  (6.1s)
+done.
+21:38:17   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.2_s303.png  (25.7s)
+done.
+21:38:43   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101__d0.1_nr_d0.2_s303.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1_master_d0.2_s303.png  (6.1s)
+done.
+  grid -> Gilbert Black Dragon FIght_v1_seed101__d0.1__grid.png  (9 panels, 3x3)
+21:38:54   ✓ stitched Gilbert Black Dragon FIght_v1_seed101__d0.1__grid.png
+21:38:54 === Gilbert Downed_photoreal ===
+21:38:54   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.1_s101.png  (24.3s)
+done.
+21:39:19   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.1_s101.png -> Gilbert Downed_photoreal_master_d0.1_s101.png  (6.1s)
+done.
+21:39:25   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.1_s202.png  (22.9s)
+done.
+21:39:49   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.1_s202.png -> Gilbert Downed_photoreal_master_d0.1_s202.png  (7.6s)
+done.
+21:39:57   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.1_s303.png  (24.3s)
+done.
+21:40:22   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.1_s303.png -> Gilbert Downed_photoreal_master_d0.1_s303.png  (6.1s)
+done.
+21:40:28   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.15_s101.png  (24.3s)
+done.
+21:40:53   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.15_s101.png -> Gilbert Downed_photoreal_master_d0.15_s101.png  (6.1s)
+done.
+21:40:59   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.15_s202.png  (23.1s)
+done.
+21:41:23   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.15_s202.png -> Gilbert Downed_photoreal_master_d0.15_s202.png  (6.1s)
+done.
+21:41:29   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.15_s303.png  (22.9s)
+done.
+21:41:53   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.15_s303.png -> Gilbert Downed_photoreal_master_d0.15_s303.png  (7.7s)
+done.
+21:42:01   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.2_s101.png  (27.2s)
+done.
+21:42:28   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.2_s101.png -> Gilbert Downed_photoreal_master_d0.2_s101.png  (7.6s)
+done.
+21:42:37   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.2_s202.png  (26.0s)
+done.
+21:43:03   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.2_s202.png -> Gilbert Downed_photoreal_master_d0.2_s202.png  (7.7s)
+done.
+21:43:11   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal.png -> Gilbert Downed_photoreal_nr_d0.2_s303.png  (27.3s)
+done.
+21:43:39   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Downed_photoreal_nr_d0.2_s303.png -> Gilbert Downed_photoreal_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> Gilbert Downed_photoreal__grid.png  (9 panels, 3x3)
+21:43:52   ✓ stitched Gilbert Downed_photoreal__grid.png
+21:43:52 === Gilbert Picks up the mask_v3_seed101__d0.2 ===
+21:43:52   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.1_s101.png  (27.2s)
+done.
+21:44:20   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.1_s101.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.1_s101.png  (7.6s)
+done.
+21:44:28   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.1_s202.png  (27.6s)
+done.
+21:44:56   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.1_s202.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.1_s202.png  (7.7s)
+done.
+21:45:04   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.1_s303.png  (22.7s)
+done.
+21:45:27   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.1_s303.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.1_s303.png  (6.1s)
+done.
+21:45:34   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.15_s101.png  (25.7s)
+done.
+21:46:00   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.15_s101.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.15_s101.png  (6.1s)
+done.
+21:46:06   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.15_s202.png  (22.7s)
+done.
+21:46:29   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.15_s202.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.15_s202.png  (6.1s)
+done.
+21:46:36   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.15_s303.png  (25.8s)
+done.
+21:47:02   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.15_s303.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.15_s303.png  (7.6s)
+done.
+21:47:10   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.2_s101.png  (28.9s)
+done.
+21:47:40   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.2_s101.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.2_s101.png  (7.9s)
+done.
+21:47:48   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.2_s202.png  (25.8s)
+done.
+21:48:15   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.2_s202.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.2_s202.png  (7.6s)
+done.
+21:48:23   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2.png -> Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.2_s303.png  (25.8s)
+done.
+21:48:49   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101__d0.2_nr_d0.2_s303.png -> Gilbert Picks up the mask_v3_seed101__d0.2_master_d0.2_s303.png  (7.7s)
+done.
+  grid -> Gilbert Picks up the mask_v3_seed101__d0.2__grid.png  (9 panels, 3x3)
+21:49:02   ✓ stitched Gilbert Picks up the mask_v3_seed101__d0.2__grid.png
+21:49:02 === Gilbert Pre Plate_v2_seed101 ===
+21:49:02   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.1_s101.png  (16.7s)
+done.
+21:49:19   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.1_s101.png -> Gilbert Pre Plate_v2_seed101_master_d0.1_s101.png  (9.2s)
+done.
+21:49:29   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.1_s202.png  (15.2s)
+done.
+21:49:45   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.1_s202.png -> Gilbert Pre Plate_v2_seed101_master_d0.1_s202.png  (7.6s)
+done.
+21:49:53   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.1_s303.png  (13.8s)
+done.
+21:50:07   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.1_s303.png -> Gilbert Pre Plate_v2_seed101_master_d0.1_s303.png  (6.1s)
+done.
+21:50:14   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.15_s101.png  (12.1s)
+done.
+21:50:26   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.15_s101.png -> Gilbert Pre Plate_v2_seed101_master_d0.15_s101.png  (7.6s)
+done.
+21:50:34   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.15_s202.png  (12.1s)
+done.
+21:50:47   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.15_s202.png -> Gilbert Pre Plate_v2_seed101_master_d0.15_s202.png  (7.7s)
+done.
+21:50:55   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.15_s303.png  (15.2s)
+done.
+21:51:10   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.15_s303.png -> Gilbert Pre Plate_v2_seed101_master_d0.15_s303.png  (7.7s)
+done.
+21:51:19   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.2_s101.png  (15.2s)
+done.
+21:51:34   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.2_s101.png -> Gilbert Pre Plate_v2_seed101_master_d0.2_s101.png  (7.7s)
+done.
+21:51:42   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.2_s202.png  (15.2s)
+done.
+21:51:58   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.2_s202.png -> Gilbert Pre Plate_v2_seed101_master_d0.2_s202.png  (7.7s)
+done.
+21:52:06   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101_nr_d0.2_s303.png  (15.1s)
+done.
+21:52:22   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101_nr_d0.2_s303.png -> Gilbert Pre Plate_v2_seed101_master_d0.2_s303.png  (7.7s)
+done.
+  grid -> Gilbert Pre Plate_v2_seed101__grid.png  (9 panels, 3x3)
+21:52:35   ✓ stitched Gilbert Pre Plate_v2_seed101__grid.png
+21:52:35 === Gilbert With Hidden Lord_v1_seed101__d0.1 ===
+21:52:35   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.1_s101.png  (15.2s)
+done.
+21:52:51   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.1_s101.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.1_s101.png  (7.6s)
+done.
+21:52:59   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.1_s202.png  (15.1s)
+done.
+21:53:15   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.1_s202.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.1_s202.png  (7.7s)
+done.
+21:53:23   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.1_s303.png  (15.2s)
+done.
+21:53:39   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.1_s303.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.1_s303.png  (7.7s)
+done.
+21:53:47   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.15_s101.png  (15.1s)
+done.
+21:54:03   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.15_s101.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.15_s101.png  (7.7s)
+done.
+21:54:11   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.15_s202.png  (15.1s)
+done.
+21:54:27   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.15_s202.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.15_s202.png  (9.4s)
+done.
+21:54:37   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.15_s303.png  (15.2s)
+done.
+21:54:52   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.15_s303.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.15_s303.png  (7.7s)
+done.
+21:55:01   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.2_s101.png  (13.6s)
+done.
+21:55:15   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.2_s101.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.2_s101.png  (7.6s)
+done.
+21:55:23   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.2_s202.png  (12.1s)
+done.
+21:55:35   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.2_s202.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.2_s202.png  (7.6s)
+done.
+21:55:43   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.2_s303.png  (12.1s)
+done.
+21:55:56   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101__d0.1_nr_d0.2_s303.png -> Gilbert With Hidden Lord_v1_seed101__d0.1_master_d0.2_s303.png  (7.7s)
+done.
+  grid -> Gilbert With Hidden Lord_v1_seed101__d0.1__grid.png  (9 panels, 3x3)
+21:56:10   ✓ stitched Gilbert With Hidden Lord_v1_seed101__d0.1__grid.png
+21:56:10 === Gilbert with Full Plate_photoreal__d0.2 ===
+21:56:10   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.1_s101.png  (15.2s)
+done.
+21:56:26   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.1_s101.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.1_s101.png  (7.7s)
+done.
+21:56:34   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.1_s202.png  (13.6s)
+done.
+21:56:48   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.1_s202.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.1_s202.png  (7.6s)
+done.
+21:56:56   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.1_s303.png  (14.1s)
+done.
+21:57:11   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.1_s303.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.1_s303.png  (7.7s)
+done.
+21:57:19   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.15_s101.png  (14.1s)
+done.
+21:57:34   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.15_s101.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.15_s101.png  (7.7s)
+done.
+21:57:42   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.15_s202.png  (12.3s)
+done.
+21:57:55   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.15_s202.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.15_s202.png  (7.7s)
+done.
+21:58:03   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.15_s303.png  (13.6s)
+done.
+21:58:17   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.15_s303.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.15_s303.png  (7.6s)
+done.
+21:58:25   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.2_s101.png  (15.8s)
+done.
+21:58:41   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.2_s101.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.2_s101.png  (9.3s)
+done.
+21:58:51   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.2_s202.png  (15.1s)
+done.
+21:59:07   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.2_s202.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.2_s202.png  (7.7s)
+done.
+21:59:15   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2.png -> Gilbert with Full Plate_photoreal__d0.2_nr_d0.2_s303.png  (15.5s)
+done.
+21:59:32   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal__d0.2_nr_d0.2_s303.png -> Gilbert with Full Plate_photoreal__d0.2_master_d0.2_s303.png  (7.6s)
+done.
+  grid -> Gilbert with Full Plate_photoreal__d0.2__grid.png  (9 panels, 3x3)
+21:59:45   ✓ stitched Gilbert with Full Plate_photoreal__d0.2__grid.png
+21:59:45 === Oolong Black Dragon Fight_v2_seed101 ===
+21:59:45   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.1_s101.png  (28.8s)
+done.
+22:00:15   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.1_s101.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.1_s101.png  (7.7s)
+done.
+22:00:23   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.1_s202.png  (27.7s)
+done.
+22:00:51   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.1_s202.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.1_s202.png  (7.6s)
+done.
+22:00:59   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.1_s303.png  (28.7s)
+done.
+22:01:28   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.1_s303.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.1_s303.png  (7.6s)
+done.
+22:01:36   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.15_s101.png  (28.8s)
+done.
+22:02:06   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.15_s101.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.15_s101.png  (7.7s)
+done.
+22:02:14   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.15_s202.png  (91.9s)
+done.
+22:03:46   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.15_s202.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.15_s202.png  (18.6s)
+done.
+22:04:08   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.15_s303.png  (106.0s)
+done.
+22:05:57   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.15_s303.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.15_s303.png  (16.3s)
+done.
+22:06:16   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.2_s101.png  (68.1s)
+done.
+22:07:27   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.2_s101.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.2_s101.png  (11.1s)
+done.
+22:07:40   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.2_s202.png  (113.1s)
+done.
+22:09:34   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.2_s202.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.2_s202.png  (19.3s)
+done.
+22:09:58   refine@native d0.2 s303
+00:05:58 winners: 16
+00:05:59 === 01-Aaric_photoreal ===
+  grid -> 01-Aaric_photoreal__grid.png  (9 panels, 3x3)
+00:06:04   ✓ stitched 01-Aaric_photoreal__grid.png
+00:06:04 === 01-Charlie_photoreal ===
+  grid -> 01-Charlie_photoreal__grid.png  (9 panels, 3x3)
+00:06:10   ✓ stitched 01-Charlie_photoreal__grid.png
+00:06:10 === Aaric 2_v2_seed101 ===
+  grid -> Aaric 2_v2_seed101__grid.png  (9 panels, 3x3)
+00:06:15   ✓ stitched Aaric 2_v2_seed101__grid.png
+00:06:15 === Charlie Again_v3_seed101 ===
+  grid -> Charlie Again_v3_seed101__grid.png  (9 panels, 3x3)
+00:06:20   ✓ stitched Charlie Again_v3_seed101__grid.png
+00:06:20 === Charlie and Hazirawn_v1_seed101 ===
+  grid -> Charlie and Hazirawn_v1_seed101__grid.png  (9 panels, 3x3)
+00:06:25   ✓ stitched Charlie and Hazirawn_v1_seed101__grid.png
+00:06:25 === Dossi (1)_v2_seed101 ===
+  grid -> Dossi (1)_v2_seed101__grid.png  (9 panels, 3x3)
+00:06:31   ✓ stitched Dossi (1)_v2_seed101__grid.png
+00:06:31 === Dossi_v2_seed101 ===
+  grid -> Dossi_v2_seed101__grid.png  (9 panels, 3x3)
+00:06:36   ✓ stitched Dossi_v2_seed101__grid.png
+00:06:36 === Gilbert Black Dragon FIght_v1_seed101__d0.1 ===
+  grid -> Gilbert Black Dragon FIght_v1_seed101__d0.1__grid.png  (9 panels, 3x3)
+00:06:41   ✓ stitched Gilbert Black Dragon FIght_v1_seed101__d0.1__grid.png
+00:06:41 === Gilbert Downed_photoreal ===
+  grid -> Gilbert Downed_photoreal__grid.png  (9 panels, 3x3)
+00:06:46   ✓ stitched Gilbert Downed_photoreal__grid.png
+00:06:46 === Gilbert Picks up the mask_v3_seed101__d0.2 ===
+  grid -> Gilbert Picks up the mask_v3_seed101__d0.2__grid.png  (9 panels, 3x3)
+00:06:51   ✓ stitched Gilbert Picks up the mask_v3_seed101__d0.2__grid.png
+00:06:51 === Gilbert Pre Plate_v2_seed101 ===
+  grid -> Gilbert Pre Plate_v2_seed101__grid.png  (9 panels, 3x3)
+00:06:56   ✓ stitched Gilbert Pre Plate_v2_seed101__grid.png
+00:06:56 === Gilbert With Hidden Lord_v1_seed101__d0.1 ===
+  grid -> Gilbert With Hidden Lord_v1_seed101__d0.1__grid.png  (9 panels, 3x3)
+00:07:01   ✓ stitched Gilbert With Hidden Lord_v1_seed101__d0.1__grid.png
+00:07:01 === Gilbert with Full Plate_photoreal__d0.2 ===
+  grid -> Gilbert with Full Plate_photoreal__d0.2__grid.png  (9 panels, 3x3)
+00:07:07   ✓ stitched Gilbert with Full Plate_photoreal__d0.2__grid.png
+00:07:07 === Oolong Black Dragon Fight_v2_seed101 ===
+00:07:07   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101.png -> Oolong Black Dragon Fight_v2_seed101_nr_d0.2_s303.png  (40.1s)
+done.
+00:07:48   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong Black Dragon Fight_v2_seed101_nr_d0.2_s303.png -> Oolong Black Dragon Fight_v2_seed101_master_d0.2_s303.png  (7.8s)
+done.
+  grid -> Oolong Black Dragon Fight_v2_seed101__grid.png  (9 panels, 3x3)
+00:08:01   ✓ stitched Oolong Black Dragon Fight_v2_seed101__grid.png
+00:08:01 === Oolong_v3_seed101 ===
+00:08:01   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.1_s101.png  (25.8s)
+done.
+00:08:27   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.1_s101.png -> Oolong_v3_seed101_master_d0.1_s101.png  (7.7s)
+done.
+00:08:36   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.1_s202.png  (64.0s)
+done.
+00:09:40   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.1_s202.png -> Oolong_v3_seed101_master_d0.1_s202.png  (9.3s)
+done.
+00:09:50   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.1_s303.png  (40.2s)
+done.
+00:10:30   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.1_s303.png -> Oolong_v3_seed101_master_d0.1_s303.png  (7.6s)
+done.
+00:10:39   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.15_s101.png  (27.4s)
+done.
+00:11:06   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.15_s101.png -> Oolong_v3_seed101_master_d0.15_s101.png  (7.7s)
+done.
+00:11:15   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.15_s202.png  (27.3s)
+done.
+00:11:42   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.15_s202.png -> Oolong_v3_seed101_master_d0.15_s202.png  (7.6s)
+done.
+00:11:51   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.15_s303.png  (27.2s)
+done.
+00:12:18   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.15_s303.png -> Oolong_v3_seed101_master_d0.15_s303.png  (7.7s)
+done.
+00:12:26   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.2_s101.png  (26.1s)
+done.
+00:12:53   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.2_s101.png -> Oolong_v3_seed101_master_d0.2_s101.png  (7.7s)
+done.
+00:13:01   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.2_s202.png  (27.6s)
+done.
+00:13:29   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.2_s202.png -> Oolong_v3_seed101_master_d0.2_s202.png  (7.7s)
+done.
+00:13:38   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Oolong_v3_seed101.png -> Oolong_v3_seed101_nr_d0.2_s303.png  (28.8s)
+done.
+00:14:07   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Oolong_v3_seed101_nr_d0.2_s303.png -> Oolong_v3_seed101_master_d0.2_s303.png  (7.8s)
+done.
+  grid -> Oolong_v3_seed101__grid.png  (9 panels, 3x3)
+00:14:20   ✓ stitched Oolong_v3_seed101__grid.png
+00:14:20 === Skwerker_v3_seed101 ===
+00:14:20   refine@native d0.1 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.1_s101.png  (30.6s)
+done.
+00:14:51   4x d0.1 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.1_s101.png -> Skwerker_v3_seed101_master_d0.1_s101.png  (7.7s)
+done.
+00:15:00   refine@native d0.1 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.1_s202.png  (86.3s)
+done.
+00:16:26   4x d0.1 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.1_s202.png -> Skwerker_v3_seed101_master_d0.1_s202.png  (7.6s)
+done.
+00:16:35   refine@native d0.1 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.1_s303.png  (28.8s)
+done.
+00:17:04   4x d0.1 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.1_s303.png -> Skwerker_v3_seed101_master_d0.1_s303.png  (7.7s)
+done.
+00:17:12   refine@native d0.15 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.15_s101.png  (28.8s)
+done.
+00:17:42   4x d0.15 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.15_s101.png -> Skwerker_v3_seed101_master_d0.15_s101.png  (7.7s)
+done.
+00:17:50   refine@native d0.15 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.15_s202.png  (27.4s)
+done.
+00:18:18   4x d0.15 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.15_s202.png -> Skwerker_v3_seed101_master_d0.15_s202.png  (7.8s)
+done.
+00:18:27   refine@native d0.15 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.15_s303.png  (28.8s)
+done.
+00:18:56   4x d0.15 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.15_s303.png -> Skwerker_v3_seed101_master_d0.15_s303.png  (7.7s)
+done.
+00:19:04   refine@native d0.2 s101
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.2_s101.png  (88.3s)
+done.
+00:20:33   4x d0.2 s101
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.2_s101.png -> Skwerker_v3_seed101_master_d0.2_s101.png  (7.7s)
+done.
+00:20:41   refine@native d0.2 s202
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.2_s202.png  (27.3s)
+done.
+00:21:09   4x d0.2 s202
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.2_s202.png -> Skwerker_v3_seed101_master_d0.2_s202.png  (9.2s)
+done.
+00:21:19   refine@native d0.2 s303
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Skwerker_v3_seed101.png -> Skwerker_v3_seed101_nr_d0.2_s303.png  (29.3s)
+done.
+00:21:49   4x d0.2 s303
+upscale mode: clean ESRGAN (4x-UltraSharp.pth, scale-by 1.0)  |  1 image(s)
+[1/1] Skwerker_v3_seed101_nr_d0.2_s303.png -> Skwerker_v3_seed101_master_d0.2_s303.png  (7.7s)
+done.
+  grid -> Skwerker_v3_seed101__grid.png  (9 panels, 3x3)
+00:22:02   ✓ stitched Skwerker_v3_seed101__grid.png
+00:22:03 DONE (rc=0) — 143 masters, 16 grids in /c/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/masters

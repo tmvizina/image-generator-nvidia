@@ -17,6 +17,14 @@ different photoreal SDXL checkpoint (e.g. a Juggernaut XL HF mirror).
 """
 from __future__ import annotations
 
+# Force UTF-8 so status glyphs don't crash a non-UTF-8 (cp1252) console.
+import sys as _utf8_console_guard
+for _s in (_utf8_console_guard.stdout, _utf8_console_guard.stderr):
+    try:
+        _s.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
+
 import argparse
 import sys
 from pathlib import Path

@@ -1,0 +1,150 @@
+15:21:45 gate: waiting for /f/SteamLibrary/steamapps/common/a/lv/seg_test/seg_0300_0400_30fps_4k.mp4
+15:28:54 gate: waiting for /f/SteamLibrary/steamapps/common/a/lv/seg_test/seg_0300_0400_30fps_4k.mp4
+15:31:24 gate: waiting for /f/SteamLibrary/steamapps/common/a/lv/seg_test/seg_0300_0400_30fps_4k.mp4
+15:33:25 gate: target appeared
+15:33:40 gate: stable at 481348640 bytes
+15:33:40 ComfyUI reachable — starting Kontext refine
+15:33:40 === Aaric ===
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:41 === Charlie ===
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:41 === Dossi ===
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:41 === Gilbert ===
+15:33:41   - Gilbert Black Dragon FIght.png
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:42   - Gilbert Downed.png
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:42   - Gilbert Picks up the mask.png
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:43   - Gilbert With Hidden Lord.png
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:43   - Gilbert with Full Plate.png
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:44   - gilbert_less_weird_armor.png
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:44 === Oolong ===
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:45 === Skwerker ===
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 193, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 184, in main
+    pid = queue(args.comfy_url, cid, g)
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\flux-kontext-refine\flux_kontext_refine.py", line 97, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "missing_node_type", "message": "Node 'UnetLoaderGGUF' not found. The custom node may not be installed.", "details": "Node ID '#1'", "extra_info": {"node_id": "1", "class_type": "UnetLoaderGGUF", "node_title": "UnetLoaderGGUF"}}, "node_errors": {}}
+15:33:45 DONE (rc=1) — 0 photoreal image(s) in /c/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output
+15:44:26 gate: target already exists — proceeding after a stability check
+15:44:41 gate: stable at 481348640 bytes
+15:44:42 preflight ✓ — ComfyUI ready, starting Kontext refine
+15:44:42 === Aaric ===
+[1/2] 01-Aaric.png -> 01-Aaric_photoreal.png  (81.6s)
+[2/2] Aaric 2.png -> Aaric 2_photoreal.png  (74.0s)
+done.
+15:47:18 === Charlie ===
+[1/3] 01-Charlie.png -> 01-Charlie_photoreal.png  (74.1s)
+[2/3] Charlie Again.png -> Charlie Again_photoreal.png  (65.0s)
+[3/3] Charlie and Hazirawn.png -> Charlie and Hazirawn_photoreal.png  (65.0s)
+done.
+15:50:43 === Dossi ===
+[1/2] Dossi (1).png -> Dossi (1)_photoreal.png  (71.1s)
+[2/2] Dossi.png -> Dossi_photoreal.png  (66.6s)
+done.
+15:53:01 === Gilbert ===
+15:53:01   - Gilbert Black Dragon FIght.png
+[1/1] Gilbert Black Dragon FIght.png -> Gilbert Black Dragon FIght_photoreal.png  (72.6s)
+done.
+15:54:14   - Gilbert Downed.png
+[1/1] Gilbert Downed.png -> Gilbert Downed_photoreal.png  (71.1s)
+done.
+15:55:26   - Gilbert Picks up the mask.png
+[1/1] Gilbert Picks up the mask.png -> Gilbert Picks up the mask_photoreal.png  (80.1s)
+done.
+15:56:46   - Gilbert With Hidden Lord.png
+[1/1] Gilbert With Hidden Lord.png -> Gilbert With Hidden Lord_photoreal.png  (80.1s)
+done.
+15:58:07   - Gilbert with Full Plate.png
+[1/1] Gilbert with Full Plate.png -> Gilbert with Full Plate_photoreal.png  (81.6s)
+done.
+15:59:29   - gilbert_less_weird_armor.png
+[1/1] gilbert_less_weird_armor.png -> gilbert_less_weird_armor_photoreal.png  (77.0s)
+done.
+16:00:46 === Oolong ===
+[1/2] Oolong Black Dragon Fight.png -> Oolong Black Dragon Fight_photoreal.png  (87.9s)
+[2/2] Oolong.png -> Oolong_photoreal.png  (70.0s)
+done.
+16:03:25 === Skwerker ===
+[1/1] Skwerker.png -> Skwerker_photoreal.png  (81.6s)
+done.
+16:04:47 DONE (rc=0) — 16 photoreal image(s) in /c/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output

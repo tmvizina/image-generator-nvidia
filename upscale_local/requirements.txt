@@ -1,0 +1,8 @@
+# upscale_local.py uses the Python 3.11 standard library only
+# (argparse, subprocess, threading, shutil, statistics, json, pathlib).
+# There is nothing to pip install.
+#
+# The real dependencies are external programs on PATH (see README.md):
+#   - realesrgan-ncnn-vulkan   (precompiled Vulkan binary + realesrgan-x2plus model)
+#   - ffmpeg / ffprobe
+#   - nvidia-smi               (ships with the NVIDIA driver; for GPU benchmarking)

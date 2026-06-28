@@ -10,6 +10,14 @@ server's /object_info: the custom + native nodes both modes need, the model file
 """
 from __future__ import annotations
 
+# Force UTF-8 so status glyphs don't crash a non-UTF-8 (cp1252) console.
+import sys as _utf8_console_guard
+for _s in (_utf8_console_guard.stdout, _utf8_console_guard.stderr):
+    try:
+        _s.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
+
 import argparse
 import shutil
 import sys
@@ -39,8 +47,16 @@ NODES = {
 
 def opts(info: dict, node: str, field: str) -> list[str]:
     try:
-        o = info[node]["input"]["required"][field][0]
-        return o if isinstance(o, list) else []
+        spec = info[node]["input"]["required"][field]
+        first = spec[0]
+        # older ComfyUI: [[opt, ...], {meta}]
+        if isinstance(first, list):
+            return first
+        # newer ComfyUI: ["COMBO", {"options": [opt, ...]}]
+        if isinstance(first, str) and len(spec) > 1 and isinstance(spec[1], dict):
+            o = spec[1].get("options", [])
+            return o if isinstance(o, list) else []
+        return []
     except Exception:
         return []
 

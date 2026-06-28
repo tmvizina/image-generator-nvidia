@@ -1,0 +1,417 @@
+17:49:14 clear — metal-texture refine over 6 winners (denoise 0.25 0.35 0.45)
+17:49:14 === Gilbert Pre Plate_v2_seed101.png ===
+17:49:14   - refine d0.25 -> Gilbert Pre Plate_v2_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:15   - refine d0.35 -> Gilbert Pre Plate_v2_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:15   - refine d0.45 -> Gilbert Pre Plate_v2_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+Traceback (most recent call last):
+  File "C:\Users\tmviz\AppData\Local\Temp\claude\C--Users-tmviz-RiderProjects-RoadBeneathDragonsWings\bb816724-0d24-4841-a1ee-d0958d8dedd4\scratchpad\stitch_metal.py", line 24, in <module>
+    im = Image.open(path).convert("RGB")
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\tmviz\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\PIL\Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Pre Plate_v2_seed101__d0.25.png'
+17:49:16   ✓ stitched Gilbert Pre Plate_v2_seed101__stitch.png
+17:49:16 === Gilbert with Full Plate_photoreal.png ===
+17:49:16   - refine d0.25 -> Gilbert with Full Plate_photoreal__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:17   - refine d0.35 -> Gilbert with Full Plate_photoreal__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:17   - refine d0.45 -> Gilbert with Full Plate_photoreal__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+Traceback (most recent call last):
+  File "C:\Users\tmviz\AppData\Local\Temp\claude\C--Users-tmviz-RiderProjects-RoadBeneathDragonsWings\bb816724-0d24-4841-a1ee-d0958d8dedd4\scratchpad\stitch_metal.py", line 24, in <module>
+    im = Image.open(path).convert("RGB")
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\tmviz\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\PIL\Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert with Full Plate_photoreal__d0.25.png'
+17:49:18   ✓ stitched Gilbert with Full Plate_photoreal__stitch.png
+17:49:18 === Gilbert With Hidden Lord_v1_seed101.png ===
+17:49:18   - refine d0.25 -> Gilbert With Hidden Lord_v1_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:19   - refine d0.35 -> Gilbert With Hidden Lord_v1_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:20   - refine d0.45 -> Gilbert With Hidden Lord_v1_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+Traceback (most recent call last):
+  File "C:\Users\tmviz\AppData\Local\Temp\claude\C--Users-tmviz-RiderProjects-RoadBeneathDragonsWings\bb816724-0d24-4841-a1ee-d0958d8dedd4\scratchpad\stitch_metal.py", line 24, in <module>
+    im = Image.open(path).convert("RGB")
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\tmviz\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\PIL\Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert With Hidden Lord_v1_seed101__d0.25.png'
+17:49:20   ✓ stitched Gilbert With Hidden Lord_v1_seed101__stitch.png
+17:49:20 === Gilbert Picks up the mask_v3_seed101.png ===
+17:49:21   - refine d0.25 -> Gilbert Picks up the mask_v3_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:21   - refine d0.35 -> Gilbert Picks up the mask_v3_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:21   - refine d0.45 -> Gilbert Picks up the mask_v3_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+Traceback (most recent call last):
+  File "C:\Users\tmviz\AppData\Local\Temp\claude\C--Users-tmviz-RiderProjects-RoadBeneathDragonsWings\bb816724-0d24-4841-a1ee-d0958d8dedd4\scratchpad\stitch_metal.py", line 24, in <module>
+    im = Image.open(path).convert("RGB")
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\tmviz\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\PIL\Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Picks up the mask_v3_seed101__d0.25.png'
+17:49:22   ✓ stitched Gilbert Picks up the mask_v3_seed101__stitch.png
+17:49:22 === Gilbert Black Dragon FIght_v1_seed101.png ===
+17:49:22   - refine d0.25 -> Gilbert Black Dragon FIght_v1_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:23   - refine d0.35 -> Gilbert Black Dragon FIght_v1_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:23   - refine d0.45 -> Gilbert Black Dragon FIght_v1_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+Traceback (most recent call last):
+  File "C:\Users\tmviz\AppData\Local\Temp\claude\C--Users-tmviz-RiderProjects-RoadBeneathDragonsWings\bb816724-0d24-4841-a1ee-d0958d8dedd4\scratchpad\stitch_metal.py", line 24, in <module>
+    im = Image.open(path).convert("RGB")
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\tmviz\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\PIL\Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Black Dragon FIght_v1_seed101__d0.25.png'
+17:49:25   ✓ stitched Gilbert Black Dragon FIght_v1_seed101__stitch.png
+17:49:25 === Charlie and Hazirawn_v1_seed101.png ===
+17:49:25   - refine d0.25 -> Charlie and Hazirawn_v1_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:25   - refine d0.35 -> Charlie and Hazirawn_v1_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+17:49:26   - refine d0.45 -> Charlie and Hazirawn_v1_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+Traceback (most recent call last):
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 205, in <module>
+    main()
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 196, in main
+    outs = comfy.wait(comfy.queue(g))
+  File "C:\Users\tmviz\RiderProjects\image-generator-nvidia\image-upscale\upscale_image.py", line 78, in queue
+    raise RuntimeError(f"/prompt rejected ({r.status_code}): {r.text[:1000]}")
+RuntimeError: /prompt rejected (400): {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"6": {"errors": [{"type": "required_input_missing", "message": "Required input is missing", "details": "batch_size", "extra_info": {"input_name": "batch_size"}}], "dependent_outputs": ["7"], "class_type": "UltimateSDUpscale"}}}
+Traceback (most recent call last):
+  File "C:\Users\tmviz\AppData\Local\Temp\claude\C--Users-tmviz-RiderProjects-RoadBeneathDragonsWings\bb816724-0d24-4841-a1ee-d0958d8dedd4\scratchpad\stitch_metal.py", line 24, in <module>
+    im = Image.open(path).convert("RGB")
+         ~~~~~~~~~~^^^^^^
+  File "C:\Users\tmviz\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\.venv\Lib\site-packages\PIL\Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Charlie and Hazirawn_v1_seed101__d0.25.png'
+17:49:27   ✓ stitched Charlie and Hazirawn_v1_seed101__stitch.png
+17:49:27 DONE (rc=1) — metal refine + stitches in /c/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine  (panels: original | d0.25 | d0.35 | d0.45)
+17:51:30 clear — metal-texture refine over 6 winners (denoise 0.25 0.35 0.45)
+17:51:31 === Gilbert Pre Plate_v2_seed101.png ===
+17:51:31   - refine d0.25 -> Gilbert Pre Plate_v2_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101__d0.25.png  (7.8s)
+done.
+17:51:39   - refine d0.35 -> Gilbert Pre Plate_v2_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101__d0.35.png  (7.6s)
+done.
+17:51:47   - refine d0.45 -> Gilbert Pre Plate_v2_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101__d0.45.png  (7.6s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Pre Plate_v2_seed101__stitch.png  (4 panels)
+17:51:56   ✓ stitched Gilbert Pre Plate_v2_seed101__stitch.png
+17:51:56 === Gilbert with Full Plate_photoreal.png ===
+17:51:56   - refine d0.25 -> Gilbert with Full Plate_photoreal__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal.png -> Gilbert with Full Plate_photoreal__d0.25.png  (7.6s)
+done.
+17:52:04   - d0.35 (exists, skip)
+17:52:04   - refine d0.45 -> Gilbert with Full Plate_photoreal__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal.png -> Gilbert with Full Plate_photoreal__d0.45.png  (7.6s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert with Full Plate_photoreal__stitch.png  (4 panels)
+17:52:12   ✓ stitched Gilbert with Full Plate_photoreal__stitch.png
+17:52:12 === Gilbert With Hidden Lord_v1_seed101.png ===
+17:52:12   - refine d0.25 -> Gilbert With Hidden Lord_v1_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101.png -> Gilbert With Hidden Lord_v1_seed101__d0.25.png  (7.5s)
+done.
+17:52:20   - refine d0.35 -> Gilbert With Hidden Lord_v1_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101.png -> Gilbert With Hidden Lord_v1_seed101__d0.35.png  (7.6s)
+done.
+17:52:28   - refine d0.45 -> Gilbert With Hidden Lord_v1_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101.png -> Gilbert With Hidden Lord_v1_seed101__d0.45.png  (7.6s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert With Hidden Lord_v1_seed101__stitch.png  (4 panels)
+17:52:37   ✓ stitched Gilbert With Hidden Lord_v1_seed101__stitch.png
+17:52:37 === Gilbert Picks up the mask_v3_seed101.png ===
+17:52:37   - refine d0.25 -> Gilbert Picks up the mask_v3_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101.png -> Gilbert Picks up the mask_v3_seed101__d0.25.png  (19.7s)
+done.
+17:52:57   - refine d0.35 -> Gilbert Picks up the mask_v3_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101.png -> Gilbert Picks up the mask_v3_seed101__d0.35.png  (18.2s)
+done.
+17:53:16   - refine d0.45 -> Gilbert Picks up the mask_v3_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101.png -> Gilbert Picks up the mask_v3_seed101__d0.45.png  (19.7s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Picks up the mask_v3_seed101__stitch.png  (4 panels)
+17:53:36   ✓ stitched Gilbert Picks up the mask_v3_seed101__stitch.png
+17:53:36 === Gilbert Black Dragon FIght_v1_seed101.png ===
+17:53:36   - refine d0.25 -> Gilbert Black Dragon FIght_v1_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.25.png  (19.7s)
+done.
+17:53:56   - refine d0.35 -> Gilbert Black Dragon FIght_v1_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.35.png  (19.6s)
+done.
+17:54:16   - refine d0.45 -> Gilbert Black Dragon FIght_v1_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.45.png  (21.2s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Black Dragon FIght_v1_seed101__stitch.png  (4 panels)
+17:54:38   ✓ stitched Gilbert Black Dragon FIght_v1_seed101__stitch.png
+17:54:39 === Charlie and Hazirawn_v1_seed101.png ===
+17:54:39   - refine d0.25 -> Charlie and Hazirawn_v1_seed101__d0.25.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101__d0.25.png  (21.1s)
+done.
+17:55:00   - refine d0.35 -> Charlie and Hazirawn_v1_seed101__d0.35.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101__d0.35.png  (19.6s)
+done.
+17:55:20   - refine d0.45 -> Charlie and Hazirawn_v1_seed101__d0.45.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101__d0.45.png  (21.2s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Charlie and Hazirawn_v1_seed101__stitch.png  (4 panels)
+17:55:42   ✓ stitched Charlie and Hazirawn_v1_seed101__stitch.png
+17:55:42 DONE (rc=0) — metal refine + stitches in /c/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine  (panels: original | d0.25 | d0.35 | d0.45)
+17:58:04 clear — metal-texture refine over 6 winners (denoise 0.1 0.2 0.3)
+17:58:05 === Gilbert Pre Plate_v2_seed101.png ===
+17:58:05   - refine d0.1 -> Gilbert Pre Plate_v2_seed101__d0.1.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101__d0.1.png  (7.6s)
+done.
+17:58:13   - refine d0.2 -> Gilbert Pre Plate_v2_seed101__d0.2.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101__d0.2.png  (7.6s)
+done.
+17:58:21   - refine d0.3 -> Gilbert Pre Plate_v2_seed101__d0.3.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Pre Plate_v2_seed101.png -> Gilbert Pre Plate_v2_seed101__d0.3.png  (8.3s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Pre Plate_v2_seed101__stitch.png  (4 panels)
+17:58:30   ✓ stitched Gilbert Pre Plate_v2_seed101__stitch.png
+17:58:31 === Gilbert with Full Plate_photoreal.png ===
+17:58:31   - refine d0.1 -> Gilbert with Full Plate_photoreal__d0.1.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal.png -> Gilbert with Full Plate_photoreal__d0.1.png  (7.9s)
+done.
+17:58:39   - refine d0.2 -> Gilbert with Full Plate_photoreal__d0.2.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal.png -> Gilbert with Full Plate_photoreal__d0.2.png  (7.6s)
+done.
+17:58:47   - refine d0.3 -> Gilbert with Full Plate_photoreal__d0.3.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert with Full Plate_photoreal.png -> Gilbert with Full Plate_photoreal__d0.3.png  (7.6s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert with Full Plate_photoreal__stitch.png  (4 panels)
+17:58:56   ✓ stitched Gilbert with Full Plate_photoreal__stitch.png
+17:58:56 === Gilbert With Hidden Lord_v1_seed101.png ===
+17:58:56   - refine d0.1 -> Gilbert With Hidden Lord_v1_seed101__d0.1.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101.png -> Gilbert With Hidden Lord_v1_seed101__d0.1.png  (7.6s)
+done.
+17:59:04   - refine d0.2 -> Gilbert With Hidden Lord_v1_seed101__d0.2.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101.png -> Gilbert With Hidden Lord_v1_seed101__d0.2.png  (7.6s)
+done.
+17:59:12   - refine d0.3 -> Gilbert With Hidden Lord_v1_seed101__d0.3.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert With Hidden Lord_v1_seed101.png -> Gilbert With Hidden Lord_v1_seed101__d0.3.png  (7.6s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert With Hidden Lord_v1_seed101__stitch.png  (4 panels)
+17:59:20   ✓ stitched Gilbert With Hidden Lord_v1_seed101__stitch.png
+17:59:20 === Gilbert Picks up the mask_v3_seed101.png ===
+17:59:20   - refine d0.1 -> Gilbert Picks up the mask_v3_seed101__d0.1.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101.png -> Gilbert Picks up the mask_v3_seed101__d0.1.png  (19.7s)
+done.
+17:59:40   - refine d0.2 -> Gilbert Picks up the mask_v3_seed101__d0.2.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101.png -> Gilbert Picks up the mask_v3_seed101__d0.2.png  (19.7s)
+done.
+18:00:00   - refine d0.3 -> Gilbert Picks up the mask_v3_seed101__d0.3.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Picks up the mask_v3_seed101.png -> Gilbert Picks up the mask_v3_seed101__d0.3.png  (19.7s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Picks up the mask_v3_seed101__stitch.png  (4 panels)
+18:00:21   ✓ stitched Gilbert Picks up the mask_v3_seed101__stitch.png
+18:00:21 === Gilbert Black Dragon FIght_v1_seed101.png ===
+18:00:21   - refine d0.1 -> Gilbert Black Dragon FIght_v1_seed101__d0.1.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.1.png  (18.2s)
+done.
+18:00:40   - refine d0.2 -> Gilbert Black Dragon FIght_v1_seed101__d0.2.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.2.png  (19.7s)
+done.
+18:01:00   - refine d0.3 -> Gilbert Black Dragon FIght_v1_seed101__d0.3.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Gilbert Black Dragon FIght_v1_seed101.png -> Gilbert Black Dragon FIght_v1_seed101__d0.3.png  (19.7s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Gilbert Black Dragon FIght_v1_seed101__stitch.png  (4 panels)
+18:01:20   ✓ stitched Gilbert Black Dragon FIght_v1_seed101__stitch.png
+18:01:20 === Charlie and Hazirawn_v1_seed101.png ===
+18:01:20   - refine d0.1 -> Charlie and Hazirawn_v1_seed101__d0.1.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101__d0.1.png  (21.2s)
+done.
+18:01:42   - refine d0.2 -> Charlie and Hazirawn_v1_seed101__d0.2.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101__d0.2.png  (21.2s)
+done.
+18:02:04   - refine d0.3 -> Charlie and Hazirawn_v1_seed101__d0.3.png
+upscale mode: refine (SDXL tile)  |  1 image(s)
+[1/1] Charlie and Hazirawn_v1_seed101.png -> Charlie and Hazirawn_v1_seed101__d0.3.png  (21.2s)
+done.
+  stitched -> C:/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine/Charlie and Hazirawn_v1_seed101__stitch.png  (4 panels)
+18:02:26   ✓ stitched Charlie and Hazirawn_v1_seed101__stitch.png
+18:02:26 DONE (rc=0) — metal refine + stitches in /c/Users/tmviz/RiderProjects/image-generator-nvidia/samples/seed-images/output/metal_refine  (panels: original | d0.25 | d0.35 | d0.45)

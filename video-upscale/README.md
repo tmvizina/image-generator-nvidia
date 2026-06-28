@@ -14,6 +14,27 @@ fetch_models.py                           downloads checkpoint + upscale model
 preflight.py                              checks nodes + models + ffmpeg
 ```
 
+## Matching the cloud pods (seam-free tail regeneration)
+
+The `esrgan` mode is configured to produce **byte-for-byte-compatible** output with
+the `multi-gpu-upscale` cloud pods: same model (`RealESRGAN_x2plus.pth`, 2×) → the
+upscale is deterministic, so identical input frames give identical output pixels on
+any GPU; and the same encode (**NVENC h264, 40 Mbit, 60 fps, yuv420p**) so chunks
+concat with `-c copy`. A clip the pods didn't finish can be completed here and
+spliced in with **no visible seam**.
+
+To regenerate the **tail** a cloud run was cut off before finishing:
+```bash
+# T = duration (seconds) of the downloaded body (= sum of the pod chunks you have).
+# Use the SAME crf16 source the pod upscaled (not the original), so input frames match.
+python upscale_video.py "in_crf16.mp4" --mode esrgan --start-seconds T -o tail_4k.mp4
+# then concat the body + this tail (stream copy) and mux audio.
+```
+`--start-seconds` seeks frame-exactly because cloud-segment boundaries are keyframes.
+The 3080 Ti has only 12 GB, so ESRGAN will tile and run slower than a 5090 — lower
+`--chunk-size` if you hit VRAM limits. Add `--encoder libx264` if a box lacks
+`h264_nvenc` (still pixel-identical; only the compression differs).
+
 ## Claude Code skills (run it by asking)
 The skills live at the repo level (`../skills/`, mirrored to `../tools/`):
 - **video-upscale-setup** — "set up the video upscaler" → installs the VHS + UltimateSDUpscale nodes, downloads models, checks ffmpeg, runs preflight.

@@ -57,6 +57,14 @@ Examples:
 """
 from __future__ import annotations
 
+# Force UTF-8 so status glyphs don't crash a non-UTF-8 (cp1252) console.
+import sys as _utf8_console_guard
+for _s in (_utf8_console_guard.stdout, _utf8_console_guard.stderr):
+    try:
+        _s.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
+
 import argparse
 import json
 import re
@@ -193,8 +201,20 @@ def build_zimage_graph(shot: dict, seed: int, uploaded: dict, args) -> dict:
     IP-Adapter node (--ip-node) fed the uploaded seed images."""
     b = GraphBuilder()
     st = shot["settings"]
-    ckpt = b.add("CheckpointLoaderSimple", {"ckpt_name": args.checkpoint})
-    model, clip, vae = [ckpt, 0], [ckpt, 1], [ckpt, 2]
+    split = bool(getattr(args, "unet", ""))
+    if split:
+        # Z-Image as a SPLIT diffusion model (UNETLoader + CLIPLoader + VAELoader +
+        # TextEncodeZImageOmni) — a ComfyUI Z-Image install with no all-in-one
+        # checkpoint. Verified defaults: z_image_bf16 + qwen_3_4b (type qwen_image)
+        # + ae.safetensors + ModelSamplingAuraFlow(shift). image1..3 of the Omni
+        # encoder are where single/array seed references attach later.
+        un = b.add("UNETLoader", {"unet_name": args.unet, "weight_dtype": getattr(args, "unet_dtype", "default")})
+        cl = b.add("CLIPLoader", {"clip_name": args.clip, "type": args.clip_type})
+        vl = b.add("VAELoader", {"vae_name": args.vae})
+        model, clip, vae = [un, 0], [cl, 0], [vl, 0]
+    else:
+        ckpt = b.add("CheckpointLoaderSimple", {"ckpt_name": args.checkpoint})
+        model, clip, vae = [ckpt, 0], [ckpt, 1], [ckpt, 2]
 
     if args.use_loras:
         for a in shot["anchors"]:
@@ -221,9 +241,19 @@ def build_zimage_graph(shot: dict, seed: int, uploaded: dict, args) -> dict:
             ip = b.add(args.ip_node, {"model": model, "image": batch, "weight": a["ip_weight"]})
             model = [ip, 0]
 
-    pos = b.add("CLIPTextEncode", {"text": shot["prompt"], "clip": clip})
-    neg = b.add("CLIPTextEncode", {"text": "", "clip": clip})  # CFG 1 ignores it; KSampler still needs the input
-    latent = b.add(args.latent_class,
+    if split and getattr(args, "shift", 0) and float(args.shift) > 0:
+        msa = b.add("ModelSamplingAuraFlow", {"model": model, "shift": float(args.shift)})
+        model = [msa, 0]
+
+    if split:
+        pos = b.add("TextEncodeZImageOmni", {"clip": clip, "prompt": shot["prompt"], "auto_resize_images": True})
+        neg = b.add("TextEncodeZImageOmni", {"clip": clip, "prompt": "", "auto_resize_images": True})
+        latent_class = "EmptySD3LatentImage"
+    else:
+        pos = b.add("CLIPTextEncode", {"text": shot["prompt"], "clip": clip})
+        neg = b.add("CLIPTextEncode", {"text": "", "clip": clip})  # CFG 1 ignores it; KSampler still needs the input
+        latent_class = args.latent_class
+    latent = b.add(latent_class,
                    {"width": shot["width"], "height": shot["height"], "batch_size": args.batch_size})
     ks = b.add("KSampler", {
         "model": model, "positive": [pos, 0], "negative": [neg, 0], "latent_image": [latent, 0],
@@ -319,11 +349,64 @@ def cand_root(md: Path) -> Path:
     return md.parent / CANDIDATES_DIRNAME
 
 
+def _safe_relpath(p: Path) -> str:
+    """Path relative to the content root for display, or the absolute path when the
+    file lives outside it — per-scene prompt files live under 'Nvidia Flux Prompt/',
+    not under the 'Generated Images' content root, so relative_to() would raise."""
+    try:
+        return str(p.relative_to(G.GENERATED))
+    except ValueError:
+        return str(p)
+
+
+def load_seed_json(prompt_file: Path, override: str = "") -> dict:
+    """Decoupled seed map {Character: seed_filename | None}, read from --seed-json or
+    the sibling 'seed-images.json' next to the per-scene prompt file. The seed art
+    itself is resolved under SEED_ROOT at upload time, so the prompt prose stays free
+    of seed filenames. Returns {} when there is no JSON (legacy .zimage.md flow)."""
+    path = Path(override).expanduser() if override else (prompt_file.parent / "seed-images.json")
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001 — a malformed JSON shouldn't abort a render
+        print(f"  ! could not read {path.name}: {e}")
+        return {}
+    return data.get("seed_images", {}) or {}
+
+
+def _load_single(path: Path, size: int):
+    """Center-crop + square-resize one seed file -> [(stem, png_bytes)] (mirrors
+    generate.load_refs's per-image prep, for the single-file decoupled seed model)."""
+    from PIL import Image
+    import io
+    im = Image.open(path).convert("RGB")
+    s = min(im.size)
+    l = (im.width - s) // 2
+    t = (im.height - s) // 2
+    im = im.crop((l, t, l + s, t + s)).resize((size, size), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, format="PNG")
+    return [(path.stem, buf.getvalue())]
+
+
+def load_seed_ref(seed_ref: str, size: int):
+    """Load one seed reference under SEED_ROOT — a single file (the decoupled JSON
+    model) or a folder (the legacy 'seed images/<Char>/' anchor)."""
+    p = (G.SEED_ROOT / seed_ref).resolve()
+    if p.is_dir():
+        return G.load_refs(p, size)
+    if p.is_file():
+        return _load_single(p, size)
+    print(f"  ! seed not found under {G.SEED_ROOT}: {seed_ref}")
+    return []
+
+
 def load_ledger(md: Path) -> dict:
     f = cand_root(md) / "candidates.json"
     if f.exists():
         return json.loads(f.read_text(encoding="utf-8"))
-    return {"chapter": str(md.parent.relative_to(G.GENERATED)), "shots": {}}
+    return {"chapter": _safe_relpath(md.parent), "shots": {}}
 
 
 def save_ledger(md: Path, led: dict) -> None:
@@ -370,18 +453,30 @@ def queue_and_collect(comfy, graph: dict) -> list[bytes]:
     return out
 
 
-def upload_seeds(comfy, anchors: list[dict], ref_size: int) -> dict:
-    """Upload every seed image per character; return {name: [comfy_image_names]}."""
+def upload_seeds(comfy, anchors: list[dict], ref_size: int, seed_json: dict | None = None) -> dict:
+    """Upload each character's seed image(s); return {name: [comfy_image_names]}.
+
+    Seed source, in order: the decoupled seed-images.json (a single file per
+    character, the new model) overrides the anchor's `seed images/<Char>/` folder
+    (legacy). A character mapped to null in the JSON is skipped — its identity is
+    carried by the prompt prose alone."""
+    seed_json = seed_json or {}
     uploaded: dict[str, list[str]] = {}
     for a in anchors:
-        if not a.get("ip_folder"):
+        name = a["name"]
+        if name in seed_json:
+            ref = seed_json[name]
+            if not ref:                       # explicit null -> identity from prose only
+                continue
+            imgs = load_seed_ref(ref, ref_size)               # single file under SEED_ROOT
+        elif a.get("ip_folder"):
+            imgs = G.load_refs(G.char_folder(a["ip_folder"]), ref_size)  # legacy folder anchor
+        else:
             continue
-        imgs = G.load_refs(G.char_folder(a["ip_folder"]), ref_size)
-        names = []
-        for stem, data in imgs:
-            names.append(comfy.upload(f"zseed_{a['name']}_{stem}_{uuid.uuid4().hex[:6]}.png", data))
-        uploaded[a["name"]] = names
-        print(f"    seeds: {a['name']:10s} {len(names)} image(s)")
+        names = [comfy.upload(f"zseed_{name}_{stem}_{uuid.uuid4().hex[:6]}.png", data)
+                 for stem, data in imgs]
+        uploaded[name] = names
+        print(f"    seeds: {name:10s} {len(names)} image(s)")
     return uploaded
 
 
@@ -395,6 +490,9 @@ def cmd_render(args) -> None:
 
     comfy = None if args.dry_run else G.Comfy(args.comfy_url)
     led = load_ledger(md)
+    seed_json = load_seed_json(md, getattr(args, "seed_json", ""))
+    if seed_json:
+        print(f"  seed-images.json: {', '.join(f'{k}={v}' for k, v in seed_json.items())}")
     import random
 
     for shot in shots:
@@ -406,7 +504,7 @@ def cmd_render(args) -> None:
 
         uploaded = {}
         if args.ip_node and not args.dry_run:
-            uploaded = upload_seeds(comfy, shot["anchors"], args.ref_size)
+            uploaded = upload_seeds(comfy, shot["anchors"], args.ref_size, seed_json)
 
         cands: list[dict] = []
         idx = 0
@@ -441,9 +539,9 @@ def cmd_render(args) -> None:
         save_ledger(md, led)
         if not args.dry_run and cands:
             sheet = build_contact_sheet(shot_dir, cands)
-            print(f"  contact sheet -> {sheet.relative_to(G.GENERATED)}")
+            print(f"  contact sheet -> {_safe_relpath(sheet)}")
 
-    print(f"\nDone. Candidates under {cand_root(md).relative_to(G.GENERATED)}/")
+    print(f"\nDone. Candidates under {_safe_relpath(cand_root(md))}/")
     if args.dry_run:
         print("(dry-run: wrote api_cand_*.json graphs, generated nothing)")
 
@@ -491,7 +589,7 @@ def cmd_upscale(args) -> None:
              else (args.upscale_model + (" +refine" if args.refine else ""))}]
         print(f"  upscaled cand_{p:02d} -> {out_name}")
     save_ledger(md, led)
-    print(f"\nReview the upscales in {shot_dir.relative_to(G.GENERATED)}/ , then run `assign`.")
+    print(f"\nReview the upscales in {_safe_relpath(shot_dir)}/ , then run `assign`.")
 
 
 def cmd_assign(args) -> None:
@@ -527,7 +625,9 @@ def main() -> None:
 
     def common(p):
         p.add_argument("--chapter", required=True,
-                       help="'Book 1/Chapter NN - Title' or a path to image-prompts.zimage.md")
+                       help="'Book 1/Chapter NN - Title', a path to image-prompts.zimage.md, "
+                            "or a path to a single per-scene .md file (one '### Shot' block) for "
+                            "targeted re-rendering")
         p.add_argument("--content-root", default=None,
                        help="root of the 'Generated Images' tree (default: bundled samples/; "
                             "or set IMG_CONTENT_ROOT). Point at your manuscript for a real run.")
@@ -549,6 +649,23 @@ def main() -> None:
                    help="load per-character zimg-<char> LoRAs named in the anchors")
     r.add_argument("--ip-node", default="",
                    help="class name of a Z-Image IP-Adapter node to feed seed images into (install-specific; off by default)")
+    r.add_argument("--seed-json", default="",
+                   help="decoupled character->seed-file map (default: the 'seed-images.json' "
+                        "sibling of the prompt file). Overrides legacy anchor seed folders.")
+    # --- split Z-Image path (UNETLoader + CLIPLoader + TextEncodeZImageOmni) ---
+    r.add_argument("--unet", default="",
+                   help="render Z-Image as a SPLIT diffusion model via UNETLoader (e.g. "
+                        "z_image_bf16.safetensors). Set this when ComfyUI has no all-in-one "
+                        "checkpoint; switches to CLIPLoader + TextEncodeZImageOmni + VAELoader.")
+    r.add_argument("--unet-dtype", default="default", help="UNETLoader weight_dtype for --unet")
+    r.add_argument("--clip", default="qwen_3_4b_fp8_mixed.safetensors",
+                   help="CLIPLoader clip_name for the --unet split path")
+    r.add_argument("--clip-type", default="qwen_image",
+                   help="CLIPLoader type for the --unet split path")
+    r.add_argument("--vae", default="ae.safetensors",
+                   help="VAELoader vae_name for the --unet split path")
+    r.add_argument("--shift", type=float, default=1.73,
+                   help="ModelSamplingAuraFlow shift for the --unet split path (0 to skip)")
     r.add_argument("--ref-size", type=int, default=512, help="square size seed images are resized to before upload")
     r.add_argument("--gen-workflow", default="",
                    help="exported ComfyUI API-format JSON to template instead of the in-code graph")
